@@ -3,31 +3,193 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Temur — Portfolio</title>
+    <title>Temur — Amaliy Loyiha (IT & Web)</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background: #eef2f7;
-            padding: 50px;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
         }
-
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            border-bottom: 2px solid #f59e0b;
+            padding: 70px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.6rem;
+            color: #f8fafc;
+            margin-bottom: 10px;
+        }
+        header h1 span {
+            color: #f59e0b;
+        }
+        header p {
+            font-size: 1.15rem;
+            color: #94a3b8;
+            max-width: 620px;
+            margin: 0 auto 25px;
+        }
+        .btn {
+            display: inline-block;
+            background: #f59e0b;
+            color: #0f172a;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .btn:hover {
+            background: #fbbf24;
+            transform: translateY(-2px);
+        }
+        nav {
+            background: #1e293b;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            text-align: center;
+            padding: 14px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #f59e0b;
+        }
+        .container {
+            max-width: 960px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+        section {
+            margin-bottom: 55px;
+        }
+        h2 {
+            font-size: 1.8rem;
+            color: #f8fafc;
+            margin-bottom: 20px;
+            border-left: 5px solid #f59e0b;
+            padding-left: 14px;
+        }
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 20px;
+        }
         .card {
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-            max-width: 500px;
-            margin: auto;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: #f59e0b;
+        }
+        .card h3 {
+            color: #f59e0b;
+            margin-bottom: 10px;
+        }
+        /* Interaktiv Test bo'limi */
+        .quiz-box {
+            background: #1e293b;
+            padding: 28px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+        .question p {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #f8fafc;
+        }
+        .question label {
+            display: block;
+            background: #0f172a;
+            padding: 10px 14px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            border: 1px solid #334155;
+            transition: border-color 0.2s;
+        }
+        .question label:hover {
+            border-color: #f59e0b;
+        }
+        button.submit-btn {
+            background: #f59e0b;
+            color: #0f172a;
+            border: none;
+            padding: 12px 26px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button.submit-btn:hover {
+            background: #fbbf24;
+        }
+        .score-box {
+            margin-top: 18px;
+            padding: 14px;
+            border-radius: 8px;
+            background: #064e3b;
+            color: #a7f3d0;
+            font-weight: bold;
+            display: none;
+        }
+        footer {
+            background: #090d16;
+            color: #64748b;
+            text-align: center;
+            padding: 24px 20px;
+            margin-top: 50px;
         }
     </style>
 </head>
 <body>
-    <div class="card">
-        <h1>Temur</h1>
-        <h2>Dasturchi / IT talabasi</h2>
-        <p>Men Cloud Computing va dasturlashni o'rganyapman.</p>
-        <p>GitHub portfolio sahifam.</p>
-    </div>
-</body>
-</html>
+
+    <header>
+        <h1>Salom, men <span>Temur</span>!</h1>
+        <p>Axborot texnologiyalari, dasturlash va kiberxavfsizlik asoslari bo‘yicha shaxsiy veb-sahifa hamda interaktiv loyiha.</p>
+        <a href="#quiz" class="btn">Mini-testni boshlash</a>
+    </header>
+
+    <nav>
+        <a href="#about">Men haqimda</a>
+        <a href="#directions">Yo‘nalishlar</a>
+        <a href="#quiz">Interaktiv Test</a>
+        <a href="#contact">Aloqa</a>
+    </nav>
+
+    <div class="container">
+        <section id="about">
+            <h2>Men haqimda</h2>
+            <div class="card">
+                <p>Men Temur — kompyuter tarmoqlari, dasturlash tillari va zamonaviy veb-ilovalar yaratish bilan shug‘ullanaman. Ushbu sahifada mening o‘quv yo‘nalishlarim va JavaScript yordamida ishlaydigan kichik bilim sinovi tizimi joylashtirilgan.</p>
+            </div>
+        </section>
+
+        <section id="directions">
+            <h2>Asosiy yo‘nalishlarim</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Web-dasturlash</h3>
+                    <p>HTML5, CSS3 va JavaScript texnologiyalari asosida te
